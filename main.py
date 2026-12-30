@@ -7,22 +7,22 @@ from telegram.ext import (
     filters
 )
 
-BOT_TOKEN = ""
+BOT_TOKEN = "YANGI_TOKENNI_SHU_YERGA_QOYING"
 
 movies = {
-    "45": {
-        "title": "qasoskorlar",
-        "year": "2026",
+    "1": {
+        "title": "Qirol sher",
+        "year": "2019",
         "rating": "8.5",
-        "plot": "qasoskorlar  5",
-        "video": ""
+        "plot": "Arslonlar qirolligi haqida multfilm",
+        "video": "https://t.me/kunfu_pand/297"
     },
     "181": {
         "title": "Chaqmoq Makvin",
         "year": "2006",
         "rating": "7.8",
         "plot": "Poygachi mashinalar sarguzashtlari",
-        "video": ""
+        "video": "https://t.me/chaqmoq_makvin4/5"
     }
 }
 
