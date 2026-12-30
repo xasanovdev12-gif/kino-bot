@@ -7,22 +7,22 @@ from telegram.ext import (
     filters
 )
 
-BOT_TOKEN = "9124321388:AAG3X1CEdvXfIhZ0XhW3ywTLpQEp0ktsDUU"
+BOT_TOKEN = ""
 
 movies = {
     "45": {
         "title": "qasoskorlar",
         "year": "2026",
         "rating": "8.5",
-        "plot": "qasoskorlar 5",
-        "video": "https://t.me/drededf/3"
+        "plot": "qasoskorlar  5",
+        "video": ""
     },
     "181": {
         "title": "Chaqmoq Makvin",
         "year": "2006",
         "rating": "7.8",
         "plot": "Poygachi mashinalar sarguzashtlari",
-        "video": "https://t.me/chaqmoq_makvin4/5"
+        "video": ""
     }
 }
 
